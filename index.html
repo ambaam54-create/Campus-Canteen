@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CampusRush — Smart Canteen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<header class="topbar">
+  <div class="brand"><span class="logo">⚡</span><div><b>CampusRush</b><small>Smart Canteen</small></div></div>
+  <div class="location">📍 Main Campus Canteen ▾</div>
+  <div class="actions"><button id="demoBtn" class="icon-btn" title="Demo mode">⚙</button><button class="avatar">AM</button></div>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <span class="eyebrow">LIVE CAMPUS DEMAND</span>
+    <h1>What's the rush today?</h1>
+    <p id="rushText">Peak lunch rush — order ahead to save time.</p>
+  </div>
+  <div class="demand-pill" id="demandPill">🔥 HIGH DEMAND</div>
+</section>
+
+<section class="stats">
+  <div class="stat"><span>Current Queue</span><strong id="queue">24 orders</strong></div>
+  <div class="stat"><span>Normal Wait</span><strong id="normalWait">22 min</strong></div>
+  <div class="stat express-stat"><span>Express Wait</span><strong id="expressWait">7 min</strong></div>
+</section>
+
+<section class="rush-card">
+  <div class="rush-top"><div><b>🔥 Lunch Rush</b><p id="rushDetail">High demand · 14 express slots left</p></div><div class="capacity" id="capacity">92%</div></div>
+  <div class="bar"><i id="capacityBar"></i></div>
+  <p class="hint">Higher demand → limited express slots → higher priority fee. <b>Fee is capped.</b></p>
+</section>
+
+<section class="section-head">
+  <div><h2>Popular right now</h2><span>Fast picks for hungry students</span></div>
+  <button onclick="showMenu()">View all →</button>
+</section>
+
+<div class="categories">
+  <button class="active" data-cat="All">All</button><button data-cat="Meals">Meals</button>
+  <button data-cat="Snacks">Snacks</button><button data-cat="Drinks">Drinks</button><button data-cat="Combos">Combos</button>
+</div>
+<div id="menu" class="menu-grid"></div>
+</main>
+
+<div id="cartBar" class="cart-bar hidden"><span>🛒 <b id="cartCount">0</b> items · <b id="cartTotal">₹0</b></span><button onclick="openCart()">View Cart →</button></div>
+
+<nav class="bottom-nav">
+ <button class="active" onclick="scrollToTop()">⌂<span>Home</span></button>
+ <button onclick="showMenu()">▦<span>Menu</span></button>
+ <button onclick="openOrders()">◷<span>Orders</span></button>
+ <button onclick="alert('Profile demo: AM · Student account')">○<span>Profile</span></button>
+</nav>
+
+<div id="modal" class="modal hidden"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

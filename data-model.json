@@ -1,0 +1,7 @@
+{
+  "Student":{"id":"string","name":"string","email":"string","student_id":"string","wallet_balance":"number"},
+  "FoodItem":{"id":"string","name":"string","category":"string","price":"number","preparation_time":"number","availability":"boolean"},
+  "Order":{"id":"string","student_id":"string","items":"array","subtotal":"number","priority_fee":"number","total":"number","order_type":"normal|express","status":"string","estimated_time":"number","created_at":"datetime"},
+  "Canteen":{"id":"string","name":"string","kitchen_capacity":"number","active_orders":"number"},
+  "SurgePricing":{"demand_score":"number","priority_fee":"number","express_slots":"number","timestamp":"datetime"}
+}
